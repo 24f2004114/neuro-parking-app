@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "188206621219",
+    "project_id": "neuro-parking",
+    "storage_bucket": "neuro-parking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188206621219:android:5a7be1c1f115d4cdaec796",
+        "android_client_info": {
+          "package_name": "com.example.neuro_parking_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9UET0ISVCXFmHW8cY2iFSWov3MlScbuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
